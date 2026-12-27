@@ -2,7 +2,7 @@
 
 A complete, modular Python 3.11 cybersecurity risk scoring, indicator collection, SHA-256 deduplication, and counterfactual remediation prioritisation platform tailored for Small and Medium-sized Enterprises (SMEs).
 
----
+
 
 ## 1. System Workflow & Core Indicator Categories
 
